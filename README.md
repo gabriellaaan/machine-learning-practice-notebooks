@@ -57,5 +57,4 @@ Hapus atau lewati sel `drive.mount` dan ubah `path` data ke lokasi lokal. Visual
 
 ## Penulis
 
-Gabriella Mustika Anugraheni
-S1 Sains Data, Universitas Logistik dan Bisnis Internasional (ULBI)
+Gavi
